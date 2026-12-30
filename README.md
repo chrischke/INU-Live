@@ -6,6 +6,12 @@
 
 INU translates foreign-language chat inside the game and works without this program. WoW addons cannot access the internet, though, so the built-in translation is a dictionary. INU Live is an optional Windows program that adds exact translations: it sends the text you choose to DeepL with **your own free API key** and hands the result back through the clipboard.
 
+This is what the addon does on its own in a real raid chat, here with German as the native language (player name hidden):
+
+![Raid chat: "brb bio while we fill", followed by the German translation in blue](images/addon-raid-chat.png)
+
+And this is INU Live:
+
 ![Input field of INU Live with a text and its translation below](images/input-field-en.png)
 
 ## Download
@@ -83,6 +89,12 @@ Free for personal use, source code published for transparency. Details are in [L
 **Genaue Übersetzungen mit DeepL für das WoW-Addon [INU - Chat Translator](https://www.curseforge.com/projects/1917621).**
 
 INU übersetzt fremdsprachigen Chat im Spiel und funktioniert auch ohne dieses Programm. WoW-Addons dürfen aber nicht ins Internet, deshalb arbeitet die eingebaute Übersetzung mit einem Wörterbuch. INU Live ist ein optionales Windows-Programm für genaue Übersetzungen: Es schickt den Text, den du auswählst, mit **deinem eigenen kostenlosen API-Schlüssel** an DeepL und gibt das Ergebnis über die Zwischenablage zurück.
+
+So arbeitet das Addon allein in einem echten Raid-Chat (Spielername abgedeckt):
+
+![Schlachtzug-Chat: „brb bio while we fill“, dahinter in Blau die deutsche Übersetzung](images/addon-raid-chat.png)
+
+Und das ist INU Live:
 
 ![Schreibfeld von INU Live mit Text und Übersetzung darunter](images/input-field-de.png)
 

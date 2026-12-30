@@ -16,6 +16,8 @@ INU translates foreign-language chat inside the game and works without this prog
 
 **You need:** Windows 10 or 11, WoW Retail with the addon INU, and a free DeepL API key.
 
+**Versions:** The addon and the program have separate version numbers. INU Live 1.0.0 works with INU 1.0.1.
+
 ## Set up
 
 1. Create a DeepL API key: sign up for the free **DeepL API** plan at [deepl.com](https://www.deepl.com/pro-api) (a normal translator account is not enough). DeepL may ask for a credit card; check that the price really is 0 before the last click. Then copy the key from [API Keys & Limits](https://www.deepl.com/your-account/keys). Keys of the free plan end with `:fx`.
@@ -91,6 +93,8 @@ INU übersetzt fremdsprachigen Chat im Spiel und funktioniert auch ohne dieses P
 **Windows warnt dich beim ersten Start wahrscheinlich**, weil das Programm nicht signiert ist. Mach nur weiter, wenn du es von dieser Seite hast. Du kannst die Prüfsumme (SHA-256) aus den Versionshinweisen vergleichen, den Quellcode hier lesen oder das Programm selbst bauen.
 
 **Du brauchst:** Windows 10 oder 11, WoW Retail mit dem Addon INU und einen kostenlosen DeepL-API-Schlüssel.
+
+**Versionen:** Addon und Programm haben eigene Versionsnummern. INU Live 1.0.0 passt zu INU 1.0.1.
 
 ## Einrichten
 

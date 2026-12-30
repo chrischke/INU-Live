@@ -34,6 +34,10 @@ Never share your key with anyone.
 
 INU Live cannot translate messages from others during running Mythic+ keystones, boss fights and PvP, because the game hides chat from addons there.
 
+## Planned
+
+Google Translate as a second service, also with your own free API key. Google currently includes 500,000 free characters per month. Version 1.0.0 does not include this yet, it uses only DeepL.
+
 ## What it does and does not do
 
 - It reacts only to requests of the addon in the clipboard (they start with `#CDL?`) and to text you type into its input field. It leaves all other clipboard content alone.
@@ -103,6 +107,10 @@ Gib deinen Schlüssel nie weiter.
 **Mit dem Schreibfeld:** Drücke **Strg+Umschalt+D** und tippe deinen Text. Die Übersetzung erscheint darunter. **Enter** kopiert sie und bringt dich zurück ins Spiel, dort fügst du sie mit **Strg+V** in den Chat ein.
 
 Im laufenden Mythisch+-Schlüssel, Bosskampf und PvP kann INU Live Nachrichten von anderen nicht übersetzen, weil das Spiel den Chat dort vor Addons verbirgt.
+
+## Geplant
+
+Der Google Übersetzer als zweiter Dienst, ebenfalls mit deinem eigenen kostenlosen API-Schlüssel. Google bietet derzeit 500.000 kostenlose Zeichen im Monat. In Version 1.0.0 ist das noch nicht enthalten, sie nutzt nur DeepL.
 
 ## Was es tut und nicht tut
 

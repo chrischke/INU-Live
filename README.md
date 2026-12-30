@@ -22,7 +22,7 @@ And this is INU Live:
 
 **You need:** Windows 10 or 11, WoW Retail with the addon INU, and a free DeepL API key.
 
-**Versions:** The addon and the program have separate version numbers. INU Live 1.0.0 works with INU 1.0.1.
+**Versions:** The addon and the program have separate version numbers. INU Live 1.0.0 works with INU 1.0.1 and later.
 
 ## Set up
 
@@ -106,7 +106,7 @@ Und das ist INU Live:
 
 **Du brauchst:** Windows 10 oder 11, WoW Retail mit dem Addon INU und einen kostenlosen DeepL-API-Schlüssel.
 
-**Versionen:** Addon und Programm haben eigene Versionsnummern. INU Live 1.0.0 passt zu INU 1.0.1.
+**Versionen:** Addon und Programm haben eigene Versionsnummern. INU Live 1.0.0 passt zu INU ab Version 1.0.1.
 
 ## Einrichten
 

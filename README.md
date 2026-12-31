@@ -36,7 +36,7 @@ Never share your key with anyone.
 
 ## Use
 
-**In the addon** (`/inu`): click **[translate]** next to a message, or press **Enter** after typing your own text. Then press **Ctrl+C**, wait about a second and press **Ctrl+V**.
+**In the addon** (`/inu`): since INU 1.4.0, first click the gear at the top of the window and tick **Use INU Live (more exact with DeepL)**. You only need to do this once. Then click **[more exact]** or **[translate]** next to a message, or press **Enter** after typing your own text. Then press **Ctrl+C**, wait about a second and press **Ctrl+V**.
 
 **With the input field:** press **Ctrl+Shift+D** and type your text. The translation appears below it. **Enter** copies it and takes you back to the game, where you paste it into the chat with **Ctrl+V**.
 
@@ -118,7 +118,7 @@ Gib deinen Schlüssel nie weiter.
 
 ## Benutzen
 
-**Im Addon** (`/inu`): Klicke bei einer Nachricht auf **[übersetzen]** oder drücke nach deinem eigenen Text **Enter**. Drücke dann **Strg+C**, warte etwa eine Sekunde und drücke **Strg+V**.
+**Im Addon** (`/inu`): Klicke seit INU 1.4.0 zuerst oben im Fenster auf das Zahnrad und setze den Haken bei **INU Live nutzen (genauer mit DeepL)**. Das ist nur einmal nötig. Klicke dann bei einer Nachricht auf **[genauer]** oder **[übersetzen]** oder drücke nach deinem eigenen Text **Enter**. Drücke dann **Strg+C**, warte etwa eine Sekunde und drücke **Strg+V**.
 
 **Mit dem Schreibfeld:** Drücke **Strg+Umschalt+D** und tippe deinen Text. Die Übersetzung erscheint darunter. **Enter** kopiert sie und bringt dich zurück ins Spiel, dort fügst du sie mit **Strg+V** in den Chat ein.
 

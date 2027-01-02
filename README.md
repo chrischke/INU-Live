@@ -20,7 +20,7 @@ And this is INU Live:
 
 **Windows will probably warn you** at the first start, because the program is not signed. Only continue if you downloaded it from this page. You can compare the SHA-256 checksum in the release notes, read the source code here, or build the program yourself.
 
-**You need:** Windows 10 or 11, WoW Retail with the addon INU, and a free DeepL API key.
+**You need:** Windows 10 or 11, WoW Retail or WoW Forever with the addon INU, and a free DeepL API key.
 
 **Versions:** The addon and the program have separate version numbers. INU Live 1.0.0 works with INU 1.0.1 and later.
 
@@ -104,7 +104,7 @@ Und das ist INU Live:
 
 **Windows warnt dich beim ersten Start wahrscheinlich**, weil das Programm nicht signiert ist. Mach nur weiter, wenn du es von dieser Seite hast. Du kannst die Prüfsumme (SHA-256) aus den Versionshinweisen vergleichen, den Quellcode hier lesen oder das Programm selbst bauen.
 
-**Du brauchst:** Windows 10 oder 11, WoW Retail mit dem Addon INU und einen kostenlosen DeepL-API-Schlüssel.
+**Du brauchst:** Windows 10 oder 11, WoW Retail oder WoW Forever mit dem Addon INU und einen kostenlosen DeepL-API-Schlüssel.
 
 **Versionen:** Addon und Programm haben eigene Versionsnummern. INU Live 1.0.0 passt zu INU ab Version 1.0.1.
 
